@@ -1,6 +1,6 @@
 The ZYBO includes an FTDI FT2232HQ USB-UART bridge (attached to connector J11) that lets you use PC applications to communicate with the board using standard Windows COM port commands. Free USB-COM port drivers, available from www.ftdichip.com under the “Virtual Com Port” or VCP heading, convert USB packets to UART/serial port data. Serial port data is exchanged with the Zynq using a two-wire serial port (TXD/RXD). After the drivers are installed, I/O commands can be used from the PC directed to the COM port to produce serial data traffic on the Zynq pins. The port is tied to PS (MIO) pins and can be used in combination with the UART 1 controller. A 3.3V→1.8V voltage level translation interfaces the FT2232 with MIO Bank 501, a process transparent to the user.
 
-![(https://reference.digilentinc.com/_media/zybo/ddr.png?cache=)]
+![https://reference.digilentinc.com/_media/zybo/ddr.png?cache=]
 
 
 The board definition file takes care of mapping the correct MIO pins to the UART 1 controller and uses the following default protocol parameters: 115200 baud rate, 1 stop bit, no parity, 8-bit character length.
